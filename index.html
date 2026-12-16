@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Палеонтологический музей</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- шапка-->
+  <header class="header">
+    <div class="container header__container">
+      <div class="header__logo">
+        <img src="assets/logo.svg" alt="Логотип музея" width="66" height="66">
+      </div>
+      <nav class="header__nav">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="index.html" class="nav__link">Главная</a></li>
+          <li class="nav__item"><a href="visitors.html" class="nav__link">Посетителям</a></li>
+          <li class="nav__item"><a href="event.html" class="nav__link">История музея</a></li>
+        </ul>
+      </nav>
+      <a href="#" class="header__cart">
+        <img src="assets/cart-icon.svg" alt="Корзина" width="32" height="32">
+      </a>
+    </div>
+  </header>
+
+  <main>
+    
+    <!-- HERO -->
+	
+    <section class="hero">
+      
+      <!-- цветочки -->
+      <img src="assets/leef.png" alt="" class="hero__flowers-bg">
+
+      <div class="container hero__container">
+        
+        <h1 class="hero__title">Палеонтологический музей имени Ю. А. Орлова Российской академии наук</h1>
+
+        <!-- общий контейнер -->
+        <div class="hero__bottom-row">
+          
+          <!-- Оранжевый блок -->
+          <div class="hero__highlight">
+            <div class="hero__highlight-text-wrapper">
+              <h2 class="hero__highlight-title">Главная экспозиция</h2>
+              <p class="hero__highlight-text">
+                Богатое и разнообразное оформление интерьеров Музея способствует ощущению осязаемого соприкосновения с тайнами минувших эпох. Здесь представлены монументальные и графические произведения.
+              </p>
+            </div>
+            <!-- Динозавр -->
+            <img src="assets/67.png" alt="Скелет динозавра" class="hero__highlight-dino">
+          </div>
+
+          <!-- "Экспонат дня" -->
+          <div class="hero__media">
+            <div class="hero__exhibit-card">
+              <h3 class="hero__exhibit-label">экспонат дня</h3>
+              <img src="assets/ammonite.png" alt="Раковина" class="hero__exhibit-img">
+              <span class="hero__exhibit-name">древняя ракушка</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <div class="events__list">
+          <article class="event-card">
+            <img src="assets/event-1.jpg" alt="Из воды на сушу" class="event-card__img">
+            <h3 class="event-card__title">Из воды на сушу</h3>
+          </article>
+
+          <a href="event.html" class="event-card">
+            <img src="assets/event-2.jpg" alt="Большие ящеры" class="event-card__img">
+            <h3 class="event-card__title">Большие ящеры</h3>
+          </a>
+
+          <article class="event-card">
+            <img src="assets/event-3.jpg" alt="Древние ракообразные" class="event-card__img">
+            <h3 class="event-card__title">Ракобразные</h3>
+          </article>
+        </div>
+    </section>
+
+    <!-- О музее -->
+    <section class="about">
+      <div class="container">
+        <div class="about__card">
+          <h2 class="about__title">О музее</h2>
+          <div class="about__content">
+            <img src="assets/museum.png" alt="Музей" class="about__img">
+            <p class="about__text">
+              Один из крупнейших естественно-исторических музеев мира. Его история началась в 1937 году, а в 1966 году учреждению присвоили имя Юрия Александровича Орлова — выдающегося зоолога и палеонтолога, который внёс огромный вклад в развитие советской палеонтологии и систематизацию находок.
+            </p>
+            <p class="about__text">
+              В шести залах, выстроенных в хронологическом порядке, представлена история развития жизни на Земле: от древнейших микроорганизмов до ископаемых предков человека. Вы увидите уникальные скелеты динозавров, мамонтов, тарбозавров и других доисторических существ, а также тысячи других окаменелостей.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+    <!-- 3. футер-->
+  <footer class="footer">
+    <div class="container footer__container">
+      <div class="footer__left">
+        <img src="assets/logo.svg" alt="Логотип" class="footer__logo">
+        <div class="footer__info">
+          <p>ул. Профсоюзная, д. 123</p>
+          <p>+7 (999) 123-45-67</p>
+        </div>
+      </div>
+      <div class="footer__right">
+        <p class="footer__title">Давайте дружить</p>
+        <div class="footer__socials">
+          <a href="#" class="social-link" aria-label="видео">
+            <img src="assets/video.svg" alt="видео" class="social-icon-img">
+          </a>
+          <a href="#" class="social-link" aria-label="твитер">
+            <img src="assets/check.svg" alt="твитер" class="social-icon-img">
+          </a>
+          <a href="#" class="social-link" aria-label="поделиться">
+            <img src="assets/shere.svg" alt="OK" class="social-icon-img">
+          </a>
+        </div>
+      </div>
+    </div> 
+  </footer>
+</body>
+</html>
