@@ -29,4 +29,4 @@
 
 Загрузите ZIP-репозиторий через **Code → Download ZIP** или выполните `git clone https://github.com/USERNAME/paleo-museum.git`. Откройте `index.html` в браузере — сборка и установка зависимостей не нужны.
 
-[Отчёт об ИИ](AI-REPORT.md)
+[Отчёт об ИИ](AI-REPORT.docx)
