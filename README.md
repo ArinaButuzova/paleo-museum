@@ -1,15 +1,14 @@
-# Бутузова Арина Викторовна 3-МД-8 2026
-
+# Палеонтологический музей — сайт музея
 
 Студент — Бутузова Арина Викторовна · Группа — 3-МД-8 · Год — 2026
 
-Сайт палеонтологического музея имени Ю. А. Орлова: три страницы с информацией о музее, экспозиции, событиях и стоимости билетов. Визуальный стиль основан на кремовой палитре, тёмно-зелёных и оливковых акцентах, крупной типографике и иллюстрациях с динозаврами.
+Сайт палеонтологического музея имени Ю. А. Орлова: три страницы с информацией о музее, экспозиции, событиях и стоимости билетов. 
 
 ## Связаться с проектом
 
 - [Опубликованный сайт на GitHub Pages]( https://www.figma.com/design/VDA5QiphURvVMz5v5hOjWz/dinozavr?node-id=0-1&t=lX9fO5olEZYdtHKw-1)
-- [Макеты и прототипы в Figma]([https://www.figma.com/...](https://arinabutuzova.github.io/paleo-museum/)https://arinabutuzova.github.io/paleo-museum/)
-- [Репозиторий на GitHub]([https://github.com/USERNAME/paleo-museum](https://github.com/ArinaButuzova/paleo-museum))
+- [Макеты и прототипы в Figma](https://www.figma.com/...](https://arinabutuzova.github.io/paleo-museum/)https://arinabutuzova.github.io/paleo-museum/)
+- [Репозиторий на GitHub](https://github.com/USERNAME/paleo-museum](https://github.com/ArinaButuzova/paleo-museum))
 
 ## Страницы и технологии
 
